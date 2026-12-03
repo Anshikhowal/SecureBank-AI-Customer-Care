@@ -1,0 +1,19 @@
+# Environment and API secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+
+# Python cache and test files
+__pycache__/
+.pytest_cache/
+
+# Local database and audio recordings
+*.db
+*.wav
+*.m4a
+
+# IDE settings
+.vscode/
